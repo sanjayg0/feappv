@@ -3,7 +3,7 @@
 
 !      * * F E A P * * A Finite Element Analysis Program
 
-!....  Copyright (c) 1984-2026: Regents of the University of California
+!....  Copyright (c) 1984-2027: Regents of the University of California
 !                               All rights reserved
 
 !-----[--+---------+---------+---------+---------+---------+---------+-]
@@ -57,7 +57,7 @@
 
             tt    = etime(tary)
             tdiff = tary(1) - tdiff  ! save for timing solutions
-          
+
             if(prnt) then
               write(iow,2001) tary
               if(ior.lt.0) then
@@ -93,8 +93,8 @@
             if(rnmax.eq.0.0d0) then
               rn0 = rnorm*rnorm
             endif
-c           njpr = 1
-c           naur = 1
+!           njpr = 1
+!           naur = 1
 
             setvar = palloc(111,'TEMP1',5*neq,2) ! allocate temp storage
             fp(6) = np(111)

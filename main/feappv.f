@@ -3,14 +3,14 @@
 !-----[--.----+----.----+----.-----------------------------------------]
 !      * * F E A P p v * * Finite Element Analysis Program
 !                          -      -       -        -
-!....  Copyright (c) 1984-2026: Regents of the University of California
+!....  Copyright (c) 1984-2027: Regents of the University of California
 !                               All rights reserved
 
 !     Finite Element Analysis Program - personal version - (FEAPpv) for
 !     solution of general problem types using the finite element method.
 
 !     Programmed by:
-!                R. L. Taylor
+!                R. L. Taylor and S. Govindjee
 !                Department of Civil & Environmental Engineering
 !                University of California at Berkeley
 !                Berkeley, California 94720-1710
@@ -68,8 +68,8 @@
 !-----[--.----+----.----+----.-----------------------------------------]
 !     Set version header for output to file and screen
 
-      versn(1) = 'Release 5.1.2i'
-      versn(2) = '07 November 2026'
+      versn(1) = 'Release 5.1.2j'
+      versn(2) = '01 January 2027'
 
 !-----[--.----+----.----+----.-----------------------------------------]
 !     Set precision for real variables:
